@@ -241,16 +241,14 @@ let numbers = [10, 20, 30, 40, 50]
 // Object.entries() + fromEntries() orqali object ichidagi "age" qiymatiga 1 qoâ€˜shing.
 
 let person = {
-	name: "Ali",
+	name: 'Ali',
 	age: 25,
-	country: "Uzbekistan"
+	country: 'Uzbekistan',
 }
 
 function increaseAge(obj) {
 	// Yosh yashiringan, toping va koâ€˜paytiring ðŸ‘¶âž•
-	
-	let entries = Object.entries(obj);
-
+	let entries = Object.entries(obj)
 }
 
 // 18-masala
